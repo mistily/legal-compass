@@ -1,0 +1,6 @@
+{
+  "name": "Romanian Legal Compass",
+  "description": "End-to-end Gemini-to-MCP tool execution workspace for reviewing Romanian B2B service contract clauses with deterministic risk inspection and transparent execution traces.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
